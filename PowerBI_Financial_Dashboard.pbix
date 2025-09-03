@@ -1,0 +1,32 @@
+# Power BI Financial Dashboard Template
+# This is a placeholder file. You need to create the actual .pbix file in Power BI Desktop
+
+## Steps to create the Power BI dashboard:
+
+1. Open Power BI Desktop
+2. Create a new report
+3. Use the Python script integration
+4. Design your dashboard with the following components:
+   - Financial summary cards
+   - Income vs Expenses charts
+   - Category breakdown pie charts
+   - Monthly trends line charts
+   - Transaction tables
+   - KPI indicators
+
+## Data Sources:
+- Use the Python script: powerbi_integration.py
+- Functions available:
+  - get_powerbi_transactions(pdf_base64, pdf_filename)
+  - get_powerbi_summary(pdf_base64, pdf_filename)
+
+## Dashboard Layout:
+- Page 1: Executive Summary
+- Page 2: Detailed Analysis
+- Page 3: Category Breakdown
+- Page 4: Trends & Patterns
+- Page 5: Transaction Details
+
+## Refresh Strategy:
+- Manual refresh when new PDFs are uploaded
+- Automatic refresh can be configured for scheduled updates
